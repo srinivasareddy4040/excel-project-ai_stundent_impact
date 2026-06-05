@@ -1,0 +1,190 @@
+# AI Student Impact Analysis using Excel
+
+## Project Overview
+
+This project analyzes the impact of Generative AI usage on student academic performance using Microsoft Excel.
+
+The objective was to understand how AI adoption influences:
+
+- GPA Improvement
+- Study Habits
+- Skill Retention
+- Burnout Risk
+- Academic Performance
+- AI Dependency
+
+The project was completed entirely using Microsoft Excel.
+
+---
+
+## Dataset Description
+
+The dataset contains student-level information including:
+
+- Student ID
+- Major Category
+- Year of Study
+- Pre Semester GPA
+- Weekly GenAI Hours
+- Primary Use Case
+- Prompt Engineering Skill
+- Tool Diversity
+- Paid Subscription
+- Traditional Study Hours
+- Perceived AI Dependency
+- Institutional Policy
+- Anxiety Level During Exams
+- Post Semester GPA
+- Skill Retention Score
+- Burnout Risk Level
+
+---
+
+## Business Problems Solved
+
+### GPA Improvement Analysis
+
+- Calculated GPA Improvement:
+  
+  GPA Improvement = Post GPA - Pre GPA
+
+- Identified students with the highest improvement.
+- Identified majors with the highest improvement.
+- Analyzed average GPA improvement by major.
+- Analyzed average GPA improvement by year of study.
+
+---
+
+### AI Usage Analysis
+
+- Which major uses AI the most?
+- Which major uses AI the least?
+- Most common AI use case among students.
+- Relationship between AI usage and GPA improvement.
+- Impact of AI dependency on performance.
+
+---
+
+### Academic Performance Analysis
+
+- Comparison of Pre GPA and Post GPA.
+- Major-wise academic performance.
+- Year-wise academic performance.
+- Identification of top-performing students.
+
+---
+
+
+---
+
+### Skill Retention Analysis
+
+- Skill retention by major.
+- Skill retention by year of study.
+- Effect of AI usage on skill retention.
+- Comparison between high AI users and low AI users.
+
+---
+
+## Excel Skills Demonstrated
+
+### Data Cleaning
+
+- Data Validation
+- Handling Missing Values
+- Data Formatting
+
+### Formulas Used
+
+- IF
+- IFS
+- COUNTIF
+- COUNTIFS
+- SUMIF
+- SUMIFS
+- AVERAGEIF
+- AVERAGEIFS
+- XLOOKUP
+- VLOOKUP
+- INDEX MATCH
+- IFERROR
+
+### Data Analysis
+
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- KPI Tracking
+- Trend Analysis
+
+#pivot tables and pivot charts
+
+- Total Students
+- Average Pre GPA
+- Average Post GPA
+- Average AI Usage Hours
+- GPA Improvement
+- Burnout Risk Distribution
+- Skill Retention Metrics
+- Major-wise Analysis
+
+---
+
+
+### Questions
+
+- Total Students
+- Average GPA
+- Average AI Usage Hours
+- Average Skill Retention
+- Burnout Percentage
+## Dashboard Features
+
+
+### Visualizations
+
+- GPA Improvement by Major
+
+
+
+---
+
+## Key Learnings
+
+Through this project I learned:
+
+- Real-world data analysis using Excel
+- Business-oriented problem solving
+- Lookup functions and data retrieval
+- Pivot table analysis
+- Data visualization techniques
+
+
+---
+
+## Project Outcome
+
+This project demonstrates the ability to perform end-to-end data analysis using Microsoft Excel, including:
+
+- Data Cleaning
+- Data Transformation
+- Business Analysis
+- Dashboard Development
+- Insight Generation
+
+---
+
+## Tools Used
+
+- Microsoft Excel
+
+---
+
+## Author
+
+Srinivasa Reddy Kandi
+
+Aspiring Data Analyst
+
+Skills:
+- Excel
